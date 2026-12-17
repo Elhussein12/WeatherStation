@@ -1,12 +1,89 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="WeatherStation.Pages.ComparePage"
-             Title="ComparePage">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-    </VerticalStackLayout>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="WeatherStation.Pages.ComparePage"
+    Title="Compare Cities">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label
+                Text="Compare Cities"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label Text="First City"
+                   FontAttributes="Bold" />
+
+            <Picker
+                x:Name="FirstCityPicker"
+                Title="Select first city" />
+
+            <Label Text="Second City" 
+                   FontAttributes="Bold" />
+
+            <Picker
+                x:Name="SecondCityPicker"
+                Title="Select second city" />
+
+            <Button
+                x:Name="CompareButton"
+                Text="Compare Weather"
+                Clicked="CompareButton_Clicked" />
+
+            <Frame Padding="15" BorderColor="LightGray">
+                <VerticalStackLayout Spacing="8">
+                    <Label
+                        Text="First City Weather"
+                        FontSize="20"
+                        FontAttributes="Bold" />
+
+                    <Label
+                        x:Name="FirstCityName"
+                        Text="City:" />
+                    <Label
+                        x:Name="FirstTemperature"
+                        Text="Temperature:" />
+                    <Label 
+                        x:Name="FirstCondition"
+                        Text="Condition:" />
+                    <Label
+                        x:Name="FirstHumidity"
+                        Text="Humidity:" />
+                    <Label
+                        x:Name="FirstWind"
+                        Text="Wind Speed:" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="15" BorderColor="LightGray">
+                <VerticalStackLayout Spacing="8">
+                    <Label
+                        Text="Second City Weather"
+                        FontSize="20"
+                        FontAttributes="Bold" />
+
+                    <Label 
+                        x:Name="SecondCityName" 
+                        Text="City:" />
+                    <Label
+                        x:Name="SecondTemperature" 
+                        Text="Temperature:" />
+                    <Label
+                        x:Name="SecondCondition" 
+                        Text="Condition:" />
+                    <Label 
+                        x:Name="SecondHumidity" 
+                        Text="Humidity:" />
+                    <Label
+                        x:Name="SecondWind"
+                        Text="Wind Speed:" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
 </ContentPage>
